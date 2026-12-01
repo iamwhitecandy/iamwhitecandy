@@ -9,8 +9,7 @@ I build web applications, backend services, game server ecosystems, and practica
 | Project | Stack | Highlights | Demo |
 | :--- | :--- | :--- | :---: |
 | [request-crm](https://github.com/iamwhitecandy/request-crm) | PHP 8.2, Laravel 12, Blade, Tailwind, MySQL | Anonymized early version of a commercial request-tracking CRM: role-based access, 33 customizable columns, live chat, work-time tracker, and direct Google Sheets API v4 (RS256 JWT) export. | [Live Demo](https://iamwhitecandy.github.io/request-crm/) |
-| [ripsound-web](https://github.com/iamwhitecandy/ripsound-web) | TypeScript, React 19, Express, FFmpeg | SoundCloud & YouTube track/playlist resolver and downloader with HLS-to-MP3 320 kbps transcoding, ID3v2 tagging, download queue, and alternative-track matching. | [Live Demo](https://iamwhitecandy.github.io/ripsound-web/) |
-| [civitai-top-slider](https://github.com/iamwhitecandy/civitai-top-slider) | Vanilla JS, HTML5, CSS3 | Zero-dependency fullscreen gallery viewer over Civitai Public API v1 with cursor pagination, slide preloading, 1:1 zoom/pan, and bilingual hotkeys. | [Live Demo](https://iamwhitecandy.github.io/civitai-top-slider/) |
+| [ripsound-web](https://github.com/iamwhitecandy/ripsound-web) | TypeScript, React 19, Express, FFmpeg | Web audio pipeline and metadata utility with HLS-to-MP3 320 kbps transcoding via FFmpeg, automatic ID3v2 tagging, batch processing queue, and stream resolution. | [Live Demo](https://iamwhitecandy.github.io/ripsound-web/) |
 
 ---
 

@@ -51,6 +51,10 @@ A connected suite of 4 repositories sharing a unified MariaDB database, authenti
 - **Frontend:** TypeScript, React, Tailwind CSS, Blade, Alpine.js, Vanilla JS, Three.js / WebGL, Web Audio API
 - **Systems & Infra:** Linux, `systemd`, `tc` / CAKE SQM, `dnsmasq`, Docker, Nginx, Cloudflare Tunnel, Bash, PowerShell, C#
 
+#### Contact
+
+- **Telegram:** [@iamwhitecandy](https://t.me/iamwhitecandy)
+
 ---
 
 <sub>Note: Most commercial and active production work is developed in private repositories (visible on the contribution graph). The public repositories above are sanitized, standalone snapshots prepared without private configs, credentials, or internal commit history.</sub>

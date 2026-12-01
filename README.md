@@ -54,6 +54,7 @@ A connected suite of 4 repositories sharing a unified MariaDB database, authenti
 #### Contact
 
 - **Telegram:** [@iamwhitecandy](https://t.me/iamwhitecandy)
+- **WhatsApp:** `@iamwhitecandy`
 
 ---
 
